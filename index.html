@@ -2066,7 +2066,6 @@
         <div class="lightbox-inner">
             <img src="" alt="" class="lightbox-img" id="lightbox-img">
             <div class="lightbox-title" id="lightbox-title"></div>
-            <div class="lightbox-desc" id="lightbox-desc"></div>
             <a href="https://lasabrosita.onlineordering.io/en?locationId=1637477&orderMode=in_store_pickup" target="_blank" rel="noopener noreferrer" class="btn-gold" data-en="Order Online" data-es="Ordenar en Línea">Order Online</a>
         </div>
         <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next dish">
@@ -2129,75 +2128,75 @@
                 badge: { en: 'Denver Favorite', es: 'Favorito de Denver' },
                 en: 'Breakfast Burritos',
                 es: 'Burritos de Desayuno',
-                desc: { en: 'Warm flour tortilla packed fresh to order.', es: 'Tortilla de harina calientita preparada al momento.' }
+                desc: { en: '', es: '' }
             },
             {
                 match: 'Quesabirrias',
                 badge: { en: 'Most Ordered', es: 'Más Pedido' },
                 en: 'Quesabirrias',
                 es: 'Quesabirrias',
-                desc: { en: 'Crispy griddled tacos with tender birria and melted cheese.', es: 'Tacos dorados a la plancha con birria y queso fundido.' }
+                desc: { en: '', es: '' }
             },
             {
                 match: 'Asada_fries',
                 en: 'Carne Asada Fries',
                 es: 'Papas con Carne Asada',
-                desc: { en: 'Golden fries topped with grilled carne asada.', es: 'Papas doradas con carne asada a la plancha.' }
+                desc: { en: '', es: '' }
             },
             {
                 match: '4_Tacos',
                 en: 'Order of 4 Tacos',
                 es: 'Orden de 4 Tacos',
-                desc: { en: 'Four classic street tacos with onion, cilantro, and lime.', es: 'Cuatro tacos clásicos con cebolla, cilantro y limón.' }
+                desc: { en: '', es: '' }
             },
             {
                 match: 'Tacos',
                 en: 'Street Tacos',
                 es: 'Tacos Tradicionales',
-                desc: { en: 'Warm corn tortillas filled with seasoned meats.', es: 'Tortillas de maíz calientitas con carnes sazonadas.' }
+                desc: { en: '', es: '' }
             },
             {
                 match: 'Smothered_Burritos',
                 badge: { en: 'House Signature', es: 'Especialidad' },
                 en: 'Smothered Burritos',
                 es: 'Burritos Bañados',
-                desc: { en: 'Smothered in house green chile and melted cheese.', es: 'Bañados con chile verde de la casa y queso derretido.' }
+                desc: { en: '', es: '' }
             },
             {
                 match: 'Tortas',
                 en: 'Mexican Tortas',
                 es: 'Tortas Mexicanas',
-                desc: { en: 'Toasted bolillo layered with savory meat and fresh toppings.', es: 'Bolillo doradito con carne sazonada y acompañamientos frescos.' }
+                desc: { en: '', es: '' }
             },
             {
                 match: 'Quesadillas',
                 en: 'Quesadillas',
                 es: 'Quesadillas',
-                desc: { en: 'Griddled golden tortilla brimming with melted cheese.', es: 'Tortilla dorada repleta de queso fundido.' }
+                desc: { en: '', es: '' }
             },
             {
                 match: 'Hamburguesas',
                 en: 'Mexican Burgers',
                 es: 'Hamburguesas',
-                desc: { en: 'Juicy grilled burger with authentic Mexican touch.', es: 'Hamburguesa jugosa con el toque tradicional mexicano.' }
+                desc: { en: '', es: '' }
             },
             {
                 match: 'Green_Chile_Cheese_Fries',
                 en: 'Green Chile Cheese Fries',
                 es: 'Papas con Chile Verde y Queso',
-                desc: { en: 'Crispy fries smothered in Denver-style green chile.', es: 'Papas crujientes bañadas en chile verde y queso.' }
+                desc: { en: '', es: '' }
             },
             {
                 match: 'Burrito_with_Small_Fries',
                 en: 'Burrito with Fries',
                 es: 'Burrito con Papas',
-                desc: { en: 'Stuffed house burrito served alongside crisp fries.', es: 'Burrito relleno acompañado de papas crujientes.' }
+                desc: { en: '', es: '' }
             },
             {
                 match: 'Burrito_',
                 en: 'Classic Burrito',
                 es: 'Burrito Clásico',
-                desc: { en: 'Wrapped fresh with seasoned meat, rice, beans, and salsa.', es: 'Preparado fresco con carne, arroz, frijoles y salsa.' }
+                desc: { en: '', es: '' }
             }
         ];
 
@@ -2382,7 +2381,7 @@
             return {
                 en: 'House Specialty',
                 es: 'Especialidad de la Casa',
-                desc: { en: 'Prepared fresh daily with authentic Mexican seasoning.', es: 'Preparado fresco todos los días con auténtico sazón mexicano.' }
+                desc: { en: '', es: '' }
             };
         }
 
@@ -2434,7 +2433,6 @@
                         <div class="dish-overlay-content">
                             <div>
                                 <h3 class="dish-name">${title}</h3>
-                                ${pattern === 'span-hero' ? `<span class="dish-sub">${info.desc[currentLang]}</span>` : ''}
                             </div>
                             <span class="dish-zoom-pill" aria-hidden="true">
                                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
@@ -2500,11 +2498,9 @@
             const lb = document.getElementById('lightbox');
             const img = document.getElementById('lightbox-img');
             const title = document.getElementById('lightbox-title');
-            const desc = document.getElementById('lightbox-desc');
             img.src = optimizeCloudinaryUrl(url, { width: 1200 });
             img.alt = info[currentLang];
             title.textContent = info[currentLang];
-            desc.textContent = info.desc[currentLang];
             lb.classList.add('open');
             document.body.style.overflow = 'hidden';
         }
